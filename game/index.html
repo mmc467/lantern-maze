@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lantern Maze — carry the light home</title>
+<style>
+  html, body { margin: 0; padding: 0; height: 100%; overflow: hidden; }
+  body {
+    background: radial-gradient(1200px 700px at 50% 30%, #1b2a52 0%, #0b1226 55%, #05081a 100%);
+    display: flex; align-items: center; justify-content: center;
+    font-family: Georgia, "Times New Roman", serif;
+  }
+  #stage { position: relative; }
+  canvas#game {
+    display: block; border-radius: 18px; cursor: pointer;
+    box-shadow: 0 30px 80px rgba(0,0,0,.65), 0 0 0 1px rgba(255,214,140,.25), 0 0 90px rgba(255,180,80,.12);
+  }
+</style>
+</head>
+<body>
+<div id="stage"><canvas id="game" width="1240" height="760"></canvas></div>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
